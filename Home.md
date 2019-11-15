@@ -19,6 +19,8 @@ R2API consists of two parts: it's submodules and it's utility functions.
 Starting with the December Content Update for Risk of Rain 2, mods will need to explicitly request submodules to be loaded. These are loaded under the `R2API` namespace.
 ### AssetAPI
 [AssetAPI](https://github.com/risk-of-thunder/R2API/wiki/AssetAPI) provides a way to load assetbundles into the game. Often used in combination with *ResourcesAPI*
+### AssetPlus
+[AssetPlus](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus) is an external project for loading language tokens/files, sounds and fonts. It's core repo may be found [here](https://github.com/mistername/AssetPlus/tree/master)
 ### CommandHelper
 Currently located under `Utils.CommandHelper`, this submodule allows mods to initialize their convars and concommands.
 ### DifficultyAPI 
