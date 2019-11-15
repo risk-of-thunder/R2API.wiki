@@ -23,3 +23,13 @@
 [ResourcesAPI](https://github.com/risk-of-thunder/R2API/wiki/ResourcesAPI)
 
 [SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SurvivorAPI)
+
+**Utils**
+
+[Notification](https://github.com/risk-of-thunder/R2API/wiki#r2api-utilities)
+
+[ChatMessage](https://github.com/risk-of-thunder/R2API/wiki#r2api-utilities)
+
+[ManualLogSourceExtension](https://github.com/risk-of-thunder/R2API/wiki#r2api-utilities)
+
+[Reflection](https://github.com/risk-of-thunder/R2API/wiki#r2api-utilities)
