@@ -1,4 +1,3 @@
-# DifficultyAPI
 This submodule allows mods to generate their own difficulties and add it to the rulebook.
 
 It exposes one method: `AddDifficulty(DifficultyDef)`. This adds the specified DifficultyDef to the rulebook and allows runs to be started in that difficulty. While this only sets the scalingfactor for the run, it provides an entry point for checking if a run is ran on your difficulty. In order to facilitate this, it returns your DifficultyIndex, so that you can easily check `RoR2.Run.instance.selectedDifficulty` against it.
