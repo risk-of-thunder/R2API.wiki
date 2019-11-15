@@ -1,7 +1,7 @@
 [AssetPlus](https://github.com/mistername/AssetPlus) provides 3 interfaces:
-1. Fonts
-2. Languages
-3. SoundBanks
+1. [Fonts](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus#fonts)
+2. [Languages](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus#languages)
+3. [SoundBanks](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus#soundBanks)
 
 Each of these interfaces automatically add files from the appropriate type into the game, and have an `Add(string path)` method to load new files in. Soundbanks and Fonts may also be loaded as bytearrays.
 
