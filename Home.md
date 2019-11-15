@@ -13,9 +13,14 @@ This is a MonoMod patch and is ran before any plugin is initialized
 This assembly provides the On and IL hooks to R2API and other mods. 
 
 ## R2API.dll
-R2API is mostly build of submodules. Starting with the December Content Update for Risk of Rain 2, mods will need to explicitly request submodules to be loaded.
+R2API consists of two parts: it's submodules and it's utility functions. 
+
+## R2API SubModules:
+Starting with the December Content Update for Risk of Rain 2, mods will need to explicitly request submodules to be loaded. These are loaded under the `R2API` namespace.
 ### AssetAPI
 [AssetAPI](https://github.com/risk-of-thunder/R2API/wiki/AssetAPI) provides a way to load assetbundles into the game. Often used in combination with *ResourcesAPI*
+### CommandHelper
+Currently located under `Utils.CommandHelper`, this submodule allows mods to initialize their convars and concommands.
 ### DifficultyAPI 
 [DifficultyAPI](https://github.com/risk-of-thunder/R2API/wiki/DifficultyAPI) adds a unified way for difficulty mods to add themselves to the menu.
 ### EntityAPI
@@ -36,3 +41,14 @@ PlayerAPI is not a valid submodule at the time of writing. If it were, it'd prov
 [ResourcesAPI](https://github.com/risk-of-thunder/R2API/wiki/ResourcesAPI) creates a detour for mods to load in their own resources/assets.
 ### SurvivorAPI
 [SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SurvivorAPI) adds a unified way to add additional survivors.
+
+## R2API Utilities
+These are generally located under `R2API.Utils` namespace.
+### Notification
+Currently located under `R2API` namespace, this class is for creating generic notifcations.
+### ChatMessage
+Eases up creating (colored) chat messages on mods.
+### ManualLogSourceExtension 
+After `using R2API.Utils`, this allows mods to generate block messages on their Logger provided by BepInEx.
+### Reflection
+After `using R2API.Utils`, this extends types and objects with cacheable reflection methods. See the Risk of Thunder Wiki.
