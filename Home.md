@@ -22,7 +22,7 @@ Starting with the December Content Update for Risk of Rain 2, mods will need to 
 ### AssetPlus
 [AssetPlus](https://github.com/risk-of-thunder/R2API/wiki/AssetPlus) is an external project for loading language tokens/files, sounds and fonts. It's core repo may be found [here](https://github.com/mistername/AssetPlus/tree/master)
 ### CommandHelper
-Currently located under `Utils.CommandHelper`, this submodule allows mods to initialize their convars and concommands.
+Currently located under `Utils.CommandHelper`, [CommandHelper](https://github.com/risk-of-thunder/R2API/wiki/CommandHelper) allows mods to initialize their convars and concommands.
 ### DifficultyAPI 
 [DifficultyAPI](https://github.com/risk-of-thunder/R2API/wiki/DifficultyAPI) adds a unified way for difficulty mods to add themselves to the menu.
 ### EntityAPI
