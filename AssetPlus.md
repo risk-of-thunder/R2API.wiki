@@ -1,4 +1,4 @@
-AssetPlus provides 3 interfaces:
+[AssetPlus](https://github.com/mistername/AssetPlus) provides 3 interfaces:
 1. Fonts
 2. Languages
 3. SoundBanks
@@ -13,11 +13,31 @@ Only the first font added by any mod will be loaded.
 Alternatively, you can add a font by using `R2API.AssetPlus.Fonts.Add(TMPro.TMP_FontAsset)` object.
 
 ## Languages** 
-By default all `*.language` files are loaded as language.
+By default all `*.language` files are loaded as language. They take the form of json files, like:
+```json
+{
+    "strings": {
+        "TOKEN1" : "value1",
+        "TOKEN2" : "value2"
+    }    
+}
+```
+These follow the same format as the vanilla tokens found in `\Risk of Rain 2_Data\Language`. You can replace `strings` with languages like `en`/`de` to restrict these tokens to specific languages.
+
+Alternatively you can add specific tokens with `R2API.AssetPlus.Languages.Add(string token, string value, string language = RoR2.Language.currentLanguage)`.
+
+Some vanilla strings have format arguments like `{0}` overwriting these with strings that have no format arguments does not create errors.
 
 ###Example
 ```csharp
-//in progress lmao
+[R2APISubmoduleDependency("AssetPlus")]
+class LanguageExample : BaseUnityPlugin
+{
+    private void Awake(){
+        R2API.AssetPlus.Languages.Add("TITLE_SINGLEPLAYER","TOP TEXT");
+        R2API.AssetPlus.Languages.Add("TITLE_EXIT","BoTtOm TeXt");
+    }
+}
 ```
  
 ## SoundBanks
