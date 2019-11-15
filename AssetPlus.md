@@ -12,7 +12,7 @@ Only the first font added by any mod will be loaded.
 
 Alternatively, you can add a font by using `R2API.AssetPlus.Fonts.Add(TMPro.TMP_FontAsset)` object.
 
-## Languages** 
+## Languages
 By default all `*.language` files are loaded as language. They take the form of json files, like:
 ```json
 {
@@ -28,7 +28,7 @@ Alternatively you can add specific tokens with `R2API.AssetPlus.Languages.Add(st
 
 Some vanilla strings have format arguments like `{0}` overwriting these with strings that have no format arguments does not create errors.
 
-###Example
+### Example
 ```csharp
 [R2APISubmoduleDependency("AssetPlus")]
 class LanguageExample : BaseUnityPlugin
