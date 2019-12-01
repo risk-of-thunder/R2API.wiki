@@ -3,7 +3,7 @@ The inventory exposes events that trigger when items are added to the inventory.
 
 ## Example
 ```csharp
-[R2APISubmoduleDependency("AssetAPI")]
+[R2APISubmoduleDependency("InventoryAPI")]
 class bodyExample: BaseUnityPlugin
 {
     //We can use your help!
