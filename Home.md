@@ -44,9 +44,9 @@ PlayerAPI is not a valid submodule at the time of writing. If it were, it'd prov
 ### SurvivorAPI
 [SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SurvivorAPI) adds a unified way to add additional survivors.
 ### SkinAPI
-[SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SkinAPI) Ask Rein
-### Skill
-[SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SkinAPI) Ask Rein
+[SkinAPI](https://github.com/risk-of-thunder/R2API/wiki/SkinAPI) Ask Rein
+### SkillAPI
+[SkillAPI](https://github.com/risk-of-thunder/R2API/wiki/SkillAPI) Ask Rein
 
 ## R2API Utilities
 These are generally located under `R2API.Utils` namespace.
