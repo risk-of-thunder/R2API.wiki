@@ -30,7 +30,7 @@ Currently located under `Utils.CommandHelper`, [CommandHelper](https://github.co
 ### InventoryAPI
 [InventoryAPI](https://github.com/risk-of-thunder/R2API/wiki/InventoryAPI) 
 ### ItemAPI
-[ItemAPI](https://github.com/risk-of-thunder/R2API/wiki/ItemAPI) adds a unified way to add Items, equipment, and elites to the game
+[ItemAPI](https://github.com/risk-of-thunder/R2API/wiki/ItemAPI) adds a unified way to add items, equipment, buffs, and elites to the game.
 ### ItemDropAPI
 [ItemDropAPI](https://github.com/risk-of-thunder/R2API/wiki/ItemDropAPI) creates a way for custom items and equipment to drop, while also allowing modders to prevent certain pickups from dropping.
 ### LoadoutAPI
@@ -40,7 +40,13 @@ Currently located under `Utils.CommandHelper`, [CommandHelper](https://github.co
 ### PlayerAPI
 PlayerAPI is not a valid submodule at the time of writing. If it were, it'd provide an abstraction layer to the playerstats for an easier way of modifiying these.
 ### ResourcesAPI
-[ResourcesAPI](https://github.com/risk-of-thunder/R2API/wiki/ResourcesAPI) creates a detour for mods to load in their own resources/assets.
+[ResourcesAPI](https://github.com/risk-of-thunder/R2API/wiki/ResourcesAPI)
+- Creates a detour for mods to load in their own resources/assets.
+- Hooking on UnityEngine.Resources.Load is being done so that the paths provided are scanned, if an assetbundle path is recognized it'll instead load the asset directly from the assetbundle. This instead of hooking every place manually is much better.
+- Custom path must follow a pattern like this :
+When an assetbundle is added to the api, a modprefix must come with it, for example : `@MyAssetBundle`
+The path to the custom object provided then looks like this : `@MyAssetBundle:Assets/Import/belt/belt.prefab`
+
 ### SurvivorAPI
 [SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SurvivorAPI) adds a unified way to add additional survivors.
 ### SkinAPI
@@ -50,6 +56,10 @@ PlayerAPI is not a valid submodule at the time of writing. If it were, it'd prov
 
 ## R2API Utilities
 These are generally located under `R2API.Utils` namespace.
+###
+APISubmodule
+Class that handle the loading of the r2api submodules, mod makers should be aware of this class as you need to use the .
+It also allow to check if a specific submodule is loaded (safety check for your mod)
 ### Notification
 Currently located under `R2API` namespace, this class is for creating generic notifcations.
 ### ChatMessage
