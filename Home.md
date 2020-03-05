@@ -16,7 +16,8 @@ This assembly provides the On and IL hooks to R2API and other mods.
 R2API consists of two parts: it's submodules and it's utility functions. 
 
 ## R2API SubModules:
-Starting with the December Content Update for Risk of Rain 2, mods will need to explicitly request submodules to be loaded. These are loaded under the `R2API` namespace.
+Starting with the December Content Update for Risk of Rain 2, mods will need to explicitly request submodules to be loaded with the **`R2APISubmoduleDependency`  attribute**. 
+These are loaded under the `R2API` namespace.
 ### AssetAPI
 [AssetAPI](https://github.com/risk-of-thunder/R2API/wiki/AssetAPI) provides a way to load assetbundles into the game. Often used in combination with *ResourcesAPI*
 ### AssetPlus
@@ -57,8 +58,8 @@ The path to the custom object provided then looks like this : `@MyAssetBundle:As
 ## R2API Utilities
 These are generally located under `R2API.Utils` namespace.
 ###
-APISubmodule
-Class that handle the loading of the r2api submodules, mod makers should be aware of this class as you need to use the .
+**APISubmodule**
+Class that handle the loading of the r2api submodules, mod makers should be aware of this class as you need to use the **`R2APISubmoduleDependency`  attribute**.
 It also allow to check if a specific submodule is loaded (safety check for your mod)
 ### Notification
 Currently located under `R2API` namespace, this class is for creating generic notifcations.
