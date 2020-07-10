@@ -24,6 +24,8 @@
 
 [SurvivorAPI](https://github.com/risk-of-thunder/R2API/wiki/SurvivorAPI)
 
+[UnlockablesAPI](https://github.com/risk-of-thunder/R2API/wiki/UnlockablesAPI)
+
 **Utils**
 
 [Notification](https://github.com/risk-of-thunder/R2API/wiki#r2api-utilities)
