@@ -62,7 +62,7 @@ public class ExampleUnlockable : ModdedUnlockable<VanillaSpriteProvider>
     public override String UnlockableNameToken { get; } = "MYNAME_MYEXAMPLEMOD_EXAMPLEUNLOCKABLE_UNLOCKABLE_NAME";
 
     // The sprite provider.
-    protected override VanillaSpriteProvider spriteProvider { get; } = new VanillaSpriteProvider( "VANILLA PATH" );
+    protected override VanillaSpriteProvider SpriteProvider { get; } = new VanillaSpriteProvider( "VANILLA PATH" );
 
 
     // All of the functionality and behaviour of your achievement is implemented through overriding base methods
