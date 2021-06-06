@@ -1,7 +1,7 @@
 This submodule allows you to add custom achievements and unlockables to your mod.
 
 ## Important types and functions
-### UnlockablesAPI.AddUnlockable
+### UnlockableAPI.AddUnlockable
 ```cs
 public static void AddUnlockable<TUnlockable>( bool serverTracked );
     where TUnlockable : BaseAchievement, IModdedUnlockableDataProvider, new()
@@ -13,21 +13,21 @@ In nearly all cases, `TUnlockable` should be a type inheriting `ModdedUnlockable
 
 **Throws when**
 - The submodule is not loaded
-- AchievementManager or UnlockablesCatalog have already initialized (they initialize after plugin `Awake()` and `OnEnable()` but before `Start()`)
+- AchievementManager or UnlockableCatalog have already initialized (they initialize after plugin `Awake()` and `OnEnable()` but before `Start()`)
 - The supplied reward identifier is already in use by another mod or the base game.
 - any implementation code in `TUnlockable` that is called here throws.
 
 ## Usage Example
 ```cs
 // Usings and standard attributes are omitted for simplicity
-[R2APISubmoduleDependency( nameof(UnlockablesAPI) )]
+[R2APISubmoduleDependency( nameof(UnlockableAPI) )]
 public class MyExampleMod : BaseUnityPlugin
 {
     // Add the unlockable in Awake (or OnEnable) or it will be too late 
     protected void Awake()
     {
         // This call adds the unlockable type
-        UnlockablesAPI.AddUnlockable<ExampleUnlockable>( true );
+        UnlockableAPI.AddUnlockable<ExampleUnlockable>( true );
     }
 }
 
